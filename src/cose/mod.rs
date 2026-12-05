@@ -1,5 +1,5 @@
 // crypto-rs: cryptography primitives and wrappers
-// Copyright 2025 Dark Bio AG. All rights reserved.
+// Copyright 2025 PostQ Labs. All rights reserved.
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
@@ -48,7 +48,7 @@
 //!
 //! # Wire profile
 //!
-//! Interoperating implementations must match these Dark Bio conventions:
+//! Interoperating implementations must match these PostQ Labs conventions:
 //!
 //! - Envelopes are untagged [`CoseSign1`] and [`CoseEncrypt0`] arrays; CBOR
 //!   tags are rejected. Headers use this crate's deterministic integer-key

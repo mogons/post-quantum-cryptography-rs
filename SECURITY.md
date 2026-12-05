@@ -1,14 +1,14 @@
 # Security policy
 
 This crate wraps cryptographic libraries and selects their parameters. It is
-the foundation of the Dark Bio ecosystem, so reports are taken seriously and
+the foundation of the PostQ Labs ecosystem, so reports are taken seriously and
 handled quickly.
 
 ## Reporting a vulnerability
 
 Please do not open a public issue for anything that looks like a security
-problem. Send a private email to peter@dark.bio instead, with a description of
-the issue, the affected version and, if you have one, a way to reproduce it.
+problem. Report it privately instead, with a description of the issue, the
+affected version and, if you have one, a way to reproduce it.
 You will get an acknowledgment within a few days, and updates as the fix
 progresses.
 

@@ -1,5 +1,5 @@
 // crypto-rs: cryptography primitives and wrappers
-// Copyright 2025 Dark Bio AG. All rights reserved.
+// Copyright 2025 PostQ Labs. All rights reserved.
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
@@ -79,7 +79,7 @@ type AEAD = hpke::aead::ChaCha20Poly1305;
 type KDF = hpke::kdf::HkdfSha256;
 
 /// Prefix prepended to caller-supplied domains in every HPKE operation to bind
-/// encryptions to Dark Bio and prevent cross-protocol reuse.
+/// encryptions to PostQ Labs and prevent cross-protocol reuse.
 pub const DOMAIN_PREFIX: &[u8] = b"dark-bio-v1:";
 
 /// Size of the secret key seed in bytes.
